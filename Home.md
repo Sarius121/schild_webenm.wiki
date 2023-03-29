@@ -1,4 +1,4 @@
-Welcome to the schild_webenm wiki!
+Welcome to the webENM wiki!
 
 If you want to learn more about the project, look at these places:
 * [Screenshots](Screenshots)
